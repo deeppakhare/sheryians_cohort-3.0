@@ -8,7 +8,7 @@ while(i<j){
     i++;
     j--;
 }
-console.log(arr);z
+console.log(arr);
 
 
 

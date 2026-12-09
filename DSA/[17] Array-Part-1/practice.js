@@ -1,16 +1,17 @@
-function findGreatestElementAndIndex(arr) {
+function findSecondGreatestElement(arr) {
     // Write your logic here
-    let maxElement = arr[0];
-    for(let i = 1; i < arr.length; i++){
-        if(maxElement < arr[i]){
-            maxElement = arr[i];
+    let first = Math.max(arr[0],arr[1]);
+    let second = Math.min(arr[0],arr[1]);
+    for(let i = 2; i < arr.length; i++){
+        if(arr[i] > first ){
+            let temp = first;
+            first = arr[i];
+            second = temp;
+        } else if((arr[i] > second && arr[i] < first) && arr[i] != first){
+            second = arr[i];
         }
-        
     }
-    let maxElementindex = arr.indexOf(maxElement);
-    let arr1 = [];
-    arr1.push(maxElement,maxElementindex);
-    return arr1 
+    return second;
 }
 
-module.exports = { findGreatestElementAndIndex };
+module.exports = { findSecondGreatestElement };
