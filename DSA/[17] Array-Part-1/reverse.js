@@ -12,11 +12,11 @@ console.log(arr);z
 
 
 
-let arr = [23, 14, 56, 87, 44, 90, 27];
+// let arr = [23, 14, 56, 87, 44, 90, 27];
 
-for(let i = 0; i < arr.length/2; i++){
-    let temp = arr[i];
-    arr[i] = arr[arr.length-i-1]
-    arr[arr.length-i-1] = temp
-}
-console.log(arr);
+// for(let i = 0; i < arr.length/2; i++){
+//     let temp = arr[i];
+//     arr[i] = arr[arr.length-i-1]
+//     arr[arr.length-i-1] = temp
+// }
+// console.log(arr);
