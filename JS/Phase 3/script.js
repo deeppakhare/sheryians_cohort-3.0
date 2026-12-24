@@ -209,7 +209,36 @@ for(let i = 1; i <= num; i++){
 
 // ---
 
-/
+// # Part 4: Arrays
+
+// ### Q16. Find the largest number in an array.
+
+// ```jsx
+// [10, 20, 30, 40, 50]
+
+// // Output: 50
+// ```
+
+// ---
+
+// ### Q17. Find the smallest number in an array.
+
+// ```jsx
+// [10, 20, 30, 40, 50]
+
+// // Output: 10
+// ```
+
+// ---
+
+// ### Q18. Find the sum of all array elements.
+
+// ```jsx
+// [1,2,3,4,5]
+
+// // Output: 15
+// ```
+
 // ---
 
 // ### Q19. Return only even numbers from an array.
